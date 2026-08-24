@@ -73,6 +73,10 @@ jobs:
 
 ```
 
+## Demo
+
+This repo includes a [Demo workflow](.github/workflows/demo.yml) that exercises the action against the [`docs/`](docs/) directory on every push, pull request, and manual dispatch. On first build, AOE Technology Radar bootstraps sample content automatically — no committed markdown is required.
+
 ## Roadmap
 
 - Add parameter for input format for the radar; Markdown is implied, under the AOE radar format "<version>/*.md", but JSON is also supported

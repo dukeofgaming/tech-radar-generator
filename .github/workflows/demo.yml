@@ -17,10 +17,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Generate demo tech radar
+      - name: Generate tech radar from docs/
         uses: ./
         with:
-          directory: ./examples/demo
+          directory: ./docs
           artifact_name: tech-radar-demo
           radar_name: Tech Radar Generator Demo
           base_path: /
@@ -28,6 +28,6 @@ jobs:
 
       - name: Verify build output
         run: |
-          test -d examples/demo/export
-          test -f examples/demo/export/index.html
+          test -d docs/export
+          test -f docs/export/index.html
           echo "Demo radar built successfully"
