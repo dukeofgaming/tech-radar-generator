@@ -12,7 +12,7 @@ graph LR
     GithubWorkflow -->|ZipArtifact| GithubActionArtifact[Github Action Artifact]
 
     subgraph GithubWorkflow
-        TechRadarAction[flexion/tech-radar-generator]
+        TechRadarAction[dukeofgaming/tech-radar-generator]
     end
 
 
@@ -63,7 +63,7 @@ jobs:
 
       - name: Generate Tech Radar
         id: deployment
-        uses: flexion/tech-radar-generator@v0.1.3
+        uses: dukeofgaming/tech-radar-generator@v0.1.4
         with:
           radar_name: My Radar
           directory: ./docs             # Directory where the radar directory is located
@@ -72,6 +72,10 @@ jobs:
           publish_to_pages: 'true'
 
 ```
+
+## Demo
+
+This repo includes a [Demo workflow](.github/workflows/demo.yml) that exercises the action against the [`docs/`](docs/) directory on every push, pull request, and manual dispatch. On first build, AOE Technology Radar bootstraps sample content automatically — no committed markdown is required.
 
 ## Roadmap
 

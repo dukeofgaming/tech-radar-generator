@@ -97,8 +97,6 @@ runs:
         # Install dependencies and build the radar
         npm install
 
-        ls node_modules/.bin  # Debug: list the contents of node_modules/.bin
-
         npm run build
 
         export EXPORT_DIR=export/${{ inputs.base_dir }}
