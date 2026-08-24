@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "license": "MIT",
   "scripts": {
-    "build": "techradar build",
+    "build": "techradar build --strict",
     "serve": "techradar serve"
   },
   "dependencies": {
-    "aoe_technology_radar": "4.3.0"
+    "aoe_technology_radar": "4.6.1"
   }
 }

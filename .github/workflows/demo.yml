@@ -1,0 +1,33 @@
+name: Demo
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate demo tech radar
+        uses: ./
+        with:
+          directory: ./examples/demo
+          artifact_name: tech-radar-demo
+          radar_name: Tech Radar Generator Demo
+          base_path: /
+          base_dir: /
+
+      - name: Verify build output
+        run: |
+          test -d examples/demo/export
+          test -f examples/demo/export/index.html
+          echo "Demo radar built successfully"

@@ -12,7 +12,7 @@ graph LR
     GithubWorkflow -->|ZipArtifact| GithubActionArtifact[Github Action Artifact]
 
     subgraph GithubWorkflow
-        TechRadarAction[flexion/tech-radar-generator]
+        TechRadarAction[dukeofgaming/tech-radar-generator]
     end
 
 
@@ -63,7 +63,7 @@ jobs:
 
       - name: Generate Tech Radar
         id: deployment
-        uses: flexion/tech-radar-generator@v0.1.3
+        uses: dukeofgaming/tech-radar-generator@v0.1.4
         with:
           radar_name: My Radar
           directory: ./docs             # Directory where the radar directory is located
